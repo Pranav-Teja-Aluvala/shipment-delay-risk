@@ -2,6 +2,10 @@
 
 This project scores the risk that an order will take longer to ship than planned. The idea is to give a dispatcher a short list of orders to check while there is still time to act.
 
+## System Architecture
+
+See the [system architecture documentation](docs/architecture.md) for the training pipeline, application components, API workflow, and prediction flow.
+
 ## Data and results
 
 I used the public [DataCo supply-chain data](https://data.mendeley.com/datasets/8gx2fvg2k6/2) because the brief did not provide its fictional Delhi cold-chain dataset. The benchmark measures late shipping and does not cover delivery-to-door timestamps, renamed hubs, or out-of-order scans.
